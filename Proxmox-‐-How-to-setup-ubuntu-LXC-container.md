@@ -2,6 +2,7 @@ Connect to Proxmox via browser
 
 Click Create CT (along top of screen)
 Enter a hostname, password
+
 **Next **
 Select Local Storage
 Choose a template (Ubuntu 22.04)
