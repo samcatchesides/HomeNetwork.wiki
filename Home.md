@@ -11,3 +11,7 @@ Ubiquiti EdgeRouter X SFP
 # PiHole
 
 # NAS
+
+# Minecraft Server - Hosted within Proxmox
+If this needs launching connect to proxmox, 101 (minecraftBedrock), console, navigate to /home/mcserver/minecraft_bedrock
+Run the command "LD_LIBRARY_PATH=. ./bedrock_server" and it will lauch
