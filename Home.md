@@ -35,12 +35,12 @@ RAID type: Synology Hybrid RAID (SHR) (With data protection for 1-drive fault to
 # Proxmox Cluster
 
 ## proxmox1
-Intel Nuc - 
-cpu: i7-1370p
-Ram: 64gb
-Storage:
-  1 x 2tb nvme
-  1 x 2tb ssd
+* Intel Nuc
+* cpu: i7-1370p
+* Ram: 64gb
+* Storage:
+*   1 x 2tb nvme
+*   1 x 2tb ssd
 
 # Minecraft Server - Hosted within Proxmox
 If this needs launching connect to proxmox, 101 (minecraftBedrock), console, navigate to /home/mcserver/minecraft_bedrock
