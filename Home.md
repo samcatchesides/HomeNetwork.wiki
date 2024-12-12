@@ -43,5 +43,13 @@ RAID type: Synology Hybrid RAID (SHR) (With data protection for 1-drive fault to
 *   1 x 2tb ssd
 
 # Minecraft Server - Hosted within Proxmox
+Setup based loosely on the guide here:
+https://pimylifeup.com/ubuntu-minecraft-bedrock-server/
+
 If this needs launching connect to proxmox, 101 (minecraftBedrock), console, navigate to /home/mcserver/minecraft_bedrock
-Run the command "LD_LIBRARY_PATH=. ./bedrock_server" and it will lauch
+Run the command "LD_LIBRARY_PATH=. ./bedrock_server" and it will lauch.
+UPGRADE - 
+
+Copy the /home/mcserver/minecraft_bedrock folder, I tend to append the name with todays date (so its clear which copy is from when). Eg today /home/mcserver/minecraft_bedrock2024_12_12
+
+Now follow the guide for new setup, but once complete copy the server.properties over from the backup into the ./minecraft_bedrock folder.. /world should still exist.
